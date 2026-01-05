@@ -1,16 +1,26 @@
-# chamada
+# NorthApp
 
-A new Flutter project.
+Aplicativo mobile desenvolvido em Flutter como projeto final do curso técnico em Informática para Internet pelo Colégio Politécnico da UFSM.
 
-## Getting Started
+O sistema foi pensado para auxiliar professores na organização de turmas, aulas e alunos, oferecendo funcionalidades básicas de gestão educacional.
 
-This project is a starting point for a Flutter application.
+## Funcionalidades
+- Cadastro e gerenciamento de turmas
+- Cadastro de alunos
+- Organização de aulas
+- Operações de CRUD
+- Persistência de dados local utilizando SQLite
 
-A few resources to get you started if this is your first Flutter project:
+## Tecnologias Utilizadas
+- Flutter
+- Dart
+- SQLite
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Objetivo do Projeto
+O objetivo do projeto foi consolidar conhecimentos em desenvolvimento mobile, modelagem de dados e organização de aplicações, simulando um cenário real de uso educacional.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Status do Projeto
+✔️ Finalizado (projeto acadêmico)
+
+## Autor
+Carlos Henrique Noetzold Negri
